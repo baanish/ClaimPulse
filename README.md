@@ -4,6 +4,10 @@ ClaimPulse is a local hackathon demo for push-to-verify meeting claims. It prese
 
 Arbor Labs is a realistic-ish fictional company used for the demo. The included evidence, Slack-style messages, run reports, and replay traces are synthetic.
 
+## Demo Video
+
+[Watch the 60-second ClaimPulse demo](media/claimpulse-demo.mp4)
+
 The demo has two recording lanes:
 
 - `hero`: Cerebras
