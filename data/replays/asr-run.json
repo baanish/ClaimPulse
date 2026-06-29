@@ -1,0 +1,28 @@
+{
+  "id": "asr-run",
+  "manifestId": "claimpulse-demo-asr",
+  "scenarioId": "hero-run",
+  "timing": {
+    "compression": 0.28,
+    "minDelayMs": 80,
+    "maxDelayMs": 900
+  },
+  "chunks": [
+    {
+      "id": "asr-001",
+      "text": "Evan, is the Cerebras run actually faster?"
+    },
+    {
+      "id": "asr-002",
+      "text": "Yes, the latest run came back about 2.5x faster."
+    },
+    {
+      "id": "asr-003",
+      "text": "And how much more expensive is the Google lane?"
+    },
+    {
+      "id": "asr-004",
+      "text": "It should only be about 1.5x the cost."
+    }
+  ]
+}

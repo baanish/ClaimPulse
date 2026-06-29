@@ -1,0 +1,36 @@
+{
+  "id": "claimpulse-demo-asr",
+  "scenarioId": "hero-run",
+  "audioRoot": ".",
+  "language": "en",
+  "chunks": [
+    {
+      "id": "asr-001",
+      "file": "assets/audio/demo-current/001.wav",
+      "speaker": "Mike",
+      "startMs": 10000,
+      "endMs": 17061
+    },
+    {
+      "id": "asr-002",
+      "file": "assets/audio/demo-current/002.wav",
+      "speaker": "Evan",
+      "startMs": 17261,
+      "endMs": 25218
+    },
+    {
+      "id": "asr-003",
+      "file": "assets/audio/demo-current/003.wav",
+      "speaker": "Mike",
+      "startMs": 25418,
+      "endMs": 36127
+    },
+    {
+      "id": "asr-004",
+      "file": "assets/audio/demo-current/004.wav",
+      "speaker": "Evan",
+      "startMs": 36327,
+      "endMs": 42279
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+[
+  {
+    "id": "msg-benchbot-run-1842",
+    "ts": "2026-06-28T18:02:11.000Z",
+    "channel": "#benchmark-runs",
+    "author": "BenchBot",
+    "role": "Run Reporter Bot",
+    "text": "run cp-2026-06-28-1842: Arbor Labs Cerebras lane verdict chain 2.08s; Google AI Studio lane verdict chain 5.21s; speedup = 2.50x.",
+    "tags": [
+      "benchmark",
+      "cerebras",
+      "google-ai-studio",
+      "arbor-labs",
+      "speedup",
+      "2.5x"
+    ]
+  },
+  {
+    "id": "msg-benchbot-run-1905",
+    "ts": "2026-06-28T19:05:44.000Z",
+    "channel": "#benchmark-runs",
+    "author": "BenchBot",
+    "role": "Run Reporter Bot",
+    "text": "run cp-2026-06-28-1905: Cerebras lane 2.14s, Google AI Studio lane 5.34s, ratio 2.49x. Same Arbor Labs standup transcript window and same local evidence set.",
+    "tags": [
+      "benchmark",
+      "cerebras",
+      "google-ai-studio",
+      "arbor-labs",
+      "ratio",
+      "2.49x"
+    ]
+  },
+  {
+    "id": "msg-benchbot-median",
+    "ts": "2026-06-28T19:19:02.000Z",
+    "channel": "#benchmark-runs",
+    "author": "BenchBot",
+    "role": "Run Reporter Bot",
+    "text": "median of the last 5 clean Arbor Labs demo runs: Cerebras lane 2.11s, Google AI Studio lane 5.28s, median speedup 2.50x. Excludes one Google API timeout.",
+    "tags": [
+      "benchmark",
+      "median",
+      "speedup",
+      "2.5x",
+      "clean-runs",
+      "arbor-labs"
+    ]
+  },
+  {
+    "id": "msg-finops-actual-5x",
+    "ts": "2026-06-28T18:34:00.000Z",
+    "channel": "#infra-costs",
+    "author": "Rina Park",
+    "role": "FinOps Lead",
+    "text": "Arbor Labs FinOps reran the invoice model after the June 28 batch. Google AI Studio is not 1.5x the Cerebras lane cost; actual blended cost is 4.8x to 5.2x depending on retries.",
+    "tags": [
+      "cost",
+      "finops",
+      "actual",
+      "5x",
+      "retries",
+      "arbor-labs"
+    ]
+  },
+  {
+    "id": "msg-cost-review-correct-estimate",
+    "ts": "2026-06-28T18:41:00.000Z",
+    "channel": "#infra-costs",
+    "author": "Devon Iyer",
+    "role": "Infra Finance",
+    "text": "Please stop using the 1.5x estimate in narration. That was the pre-retry model. With observed retry and token mix, the cost delta is closer to 5x.",
+    "tags": [
+      "cost",
+      "estimate",
+      "1.5x",
+      "5x",
+      "retry-model"
+    ]
+  },
+  {
+    "id": "msg-cost-sre-confirmation",
+    "ts": "2026-06-28T18:45:00.000Z",
+    "channel": "#provider-ops",
+    "author": "Lena Ortiz",
+    "role": "SRE",
+    "text": "Confirmed from Arbor Labs provider logs: Google AI Studio attempts drive extra retries. The demo should say Cerebras is faster; do not imply cost is only 1.5x.",
+    "tags": [
+      "provider-ops",
+      "cost",
+      "retries",
+      "google-ai-studio",
+      "cerebras"
+    ]
+  },
+  {
+    "id": "msg-demo-talk-track",
+    "ts": "2026-06-28T19:04:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Talia Chen",
+    "role": "Product Marketing",
+    "text": "Talk track update: say 2.5x faster from BenchBot. Do not say 1.5x cost; Rina's thread says the corrected cost range is roughly 5x.",
+    "tags": [
+      "demo",
+      "talk-track",
+      "2.5x",
+      "cost",
+      "5x"
+    ]
+  },
+  {
+    "id": "msg-filler-rag-cache",
+    "ts": "2026-06-28T16:00:00.000Z",
+    "channel": "#ai-platform",
+    "author": "Jules Martin",
+    "role": "AI Platform",
+    "text": "RAG cache TTL is now 8 hours for demo workspaces so replay traces remain stable.",
+    "tags": [
+      "rag",
+      "cache",
+      "demo"
+    ]
+  },
+  {
+    "id": "msg-filler-audio-normalize",
+    "ts": "2026-06-28T16:13:00.000Z",
+    "channel": "#voice-lab",
+    "author": "Elena Stone",
+    "role": "ASR Engineer",
+    "text": "Voice memo clips are normalized to 16 kHz mono before they go to Whisper.",
+    "tags": [
+      "asr",
+      "voice-memo",
+      "normalization"
+    ]
+  },
+  {
+    "id": "msg-filler-slide-export",
+    "ts": "2026-06-28T16:26:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Talia Chen",
+    "role": "Product Marketing",
+    "text": "Slide export should stay 16:9 even inside the meeting surface crop.",
+    "tags": [
+      "slides",
+      "recording",
+      "aspect-ratio"
+    ]
+  },
+  {
+    "id": "msg-filler-token-window",
+    "ts": "2026-06-28T16:39:00.000Z",
+    "channel": "#ai-platform",
+    "author": "Ari Patel",
+    "role": "ML Lead",
+    "text": "The verdict prompt should include only the last few transcript turns plus top local evidence.",
+    "tags": [
+      "prompt",
+      "tokens",
+      "evidence"
+    ]
+  },
+  {
+    "id": "msg-filler-security-no-secrets",
+    "ts": "2026-06-28T17:00:00.000Z",
+    "channel": "#security",
+    "author": "Priya Raman",
+    "role": "Security",
+    "text": "No API keys or provider tokens should ever appear in screenshots, logs, or the demo browser.",
+    "tags": [
+      "security",
+      "secrets",
+      "demo"
+    ]
+  },
+  {
+    "id": "msg-filler-queue-depth",
+    "ts": "2026-06-28T17:13:00.000Z",
+    "channel": "#provider-ops",
+    "author": "Lena Ortiz",
+    "role": "SRE",
+    "text": "Queue depth stayed under 3 during the clean Cerebras runs.",
+    "tags": [
+      "queue",
+      "cerebras",
+      "capacity"
+    ]
+  },
+  {
+    "id": "msg-filler-run-exclusion",
+    "ts": "2026-06-28T17:26:00.000Z",
+    "channel": "#benchmark-runs",
+    "author": "BenchBot",
+    "role": "Run Reporter Bot",
+    "text": "run cp-2026-06-28-1857 excluded: Google API request hit timeout threshold before verdict synthesis.",
+    "tags": [
+      "benchmark",
+      "excluded",
+      "timeout",
+      "google-ai-studio"
+    ]
+  },
+  {
+    "id": "msg-filler-pricing-sheet",
+    "ts": "2026-06-28T17:39:00.000Z",
+    "channel": "#infra-costs",
+    "author": "Devon Iyer",
+    "role": "Infra Finance",
+    "text": "The pricing sheet now separates input tokens, output tokens, and retry amplification.",
+    "tags": [
+      "cost",
+      "pricing",
+      "tokens"
+    ]
+  },
+  {
+    "id": "msg-filler-caption-copy",
+    "ts": "2026-06-28T18:00:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Grace Lin",
+    "role": "Product Marketing",
+    "text": "Caption overlay should show the engineer's claim, not the whole meeting transcript.",
+    "tags": [
+      "captions",
+      "demo",
+      "copy"
+    ]
+  },
+  {
+    "id": "msg-filler-provider-label",
+    "ts": "2026-06-28T18:13:00.000Z",
+    "channel": "#provider-ops",
+    "author": "Samir Khan",
+    "role": "Backend Engineer",
+    "text": "Provider labels should be honest: Cerebras lane and Google AI Studio lane, no vague magic wording.",
+    "tags": [
+      "provider",
+      "labels",
+      "demo"
+    ]
+  },
+  {
+    "id": "msg-filler-noah-thread",
+    "ts": "2026-06-28T18:26:00.000Z",
+    "channel": "#sales-readiness",
+    "author": "Noah Wells",
+    "role": "Sales Engineer",
+    "text": "Sales does not need cost claims in the opening demo; speed plus correction is enough.",
+    "tags": [
+      "sales",
+      "cost",
+      "demo"
+    ]
+  },
+  {
+    "id": "msg-filler-legal-review",
+    "ts": "2026-06-28T18:39:00.000Z",
+    "channel": "#legal-review",
+    "author": "Priya Raman",
+    "role": "Security",
+    "text": "Legal review is only checking data handling language, not provider benchmark math.",
+    "tags": [
+      "legal",
+      "benchmark",
+      "review"
+    ]
+  },
+  {
+    "id": "msg-filler-runbook",
+    "ts": "2026-06-28T19:00:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Theo Walsh",
+    "role": "Frontend Engineer",
+    "text": "Recording mode should use deterministic replay when replay=1 is present, then reserve live providers for the final comparison take.",
+    "tags": [
+      "recording",
+      "replay",
+      "providers"
+    ]
+  },
+  {
+    "id": "msg-filler-groq-asr",
+    "ts": "2026-06-28T19:13:00.000Z",
+    "channel": "#voice-lab",
+    "author": "Elena Stone",
+    "role": "ASR Engineer",
+    "text": "Groq ASR is clean on short clips, but replay text should remain deterministic for the final take.",
+    "tags": [
+      "groq",
+      "asr",
+      "replay"
+    ]
+  },
+  {
+    "id": "msg-filler-evidence-names",
+    "ts": "2026-06-28T19:26:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Grace Lin",
+    "role": "Product Marketing",
+    "text": "Use Mike and Evan in the call surface; cost discussion can cite Rina, Devon, and Lena.",
+    "tags": [
+      "participants",
+      "mike",
+      "evan",
+      "cost"
+    ]
+  },
+  {
+    "id": "msg-filler-metrics-glossary",
+    "ts": "2026-06-28T19:39:00.000Z",
+    "channel": "#ai-platform",
+    "author": "Ari Patel",
+    "role": "ML Lead",
+    "text": "Use wall-clock verdict-chain time, not individual model-call latency, when saying 2.5x faster.",
+    "tags": [
+      "metrics",
+      "latency",
+      "wall-clock"
+    ]
+  },
+  {
+    "id": "msg-filler-fixture-cleanup",
+    "ts": "2026-06-28T20:00:00.000Z",
+    "channel": "#eng-claims",
+    "author": "Samir Khan",
+    "role": "Backend Engineer",
+    "text": "Replay JSON should be generated from the same fixture the UI imports.",
+    "tags": [
+      "fixture",
+      "json",
+      "ui"
+    ]
+  },
+  {
+    "id": "msg-filler-log-redaction",
+    "ts": "2026-06-28T20:13:00.000Z",
+    "channel": "#security",
+    "author": "Priya Raman",
+    "role": "Security",
+    "text": "Provider stage logs can include model, latency, tokens, success, and error, but never prompts or secrets.",
+    "tags": [
+      "logs",
+      "redaction",
+      "providers"
+    ]
+  },
+  {
+    "id": "msg-filler-studio-window",
+    "ts": "2026-06-28T20:26:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Talia Chen",
+    "role": "Product Marketing",
+    "text": "For side-by-side video, keep both windows at 8:9 and let the editor adjust speed later.",
+    "tags": [
+      "video",
+      "8:9",
+      "recording"
+    ]
+  },
+  {
+    "id": "msg-filler-cost-owner",
+    "ts": "2026-06-28T20:39:00.000Z",
+    "channel": "#infra-costs",
+    "author": "Rina Park",
+    "role": "FinOps Lead",
+    "text": "Rina owns the corrected cost basis; please cite the FinOps thread instead of verbal estimates.",
+    "tags": [
+      "cost",
+      "owner",
+      "finops"
+    ]
+  },
+  {
+    "id": "msg-filler-benchmark-owner",
+    "ts": "2026-06-28T21:00:00.000Z",
+    "channel": "#benchmark-runs",
+    "author": "BenchBot",
+    "role": "Run Reporter Bot",
+    "text": "benchmark owner: automated. Manual edits to speedup values are rejected by the report job.",
+    "tags": [
+      "benchmark",
+      "bot",
+      "automation"
+    ]
+  },
+  {
+    "id": "msg-filler-support-note",
+    "ts": "2026-06-28T21:13:00.000Z",
+    "channel": "#support-readiness",
+    "author": "Marcus Reed",
+    "role": "Support Lead",
+    "text": "Support FAQ should avoid provider pricing unless finance signs off on the exact range.",
+    "tags": [
+      "support",
+      "pricing",
+      "finance"
+    ]
+  },
+  {
+    "id": "msg-filler-eval-set",
+    "ts": "2026-06-28T21:26:00.000Z",
+    "channel": "#ai-platform",
+    "author": "Ari Patel",
+    "role": "ML Lead",
+    "text": "Eval set includes speed, cost, unsupported compliance, and stale metric claims.",
+    "tags": [
+      "evals",
+      "claims",
+      "cost"
+    ]
+  },
+  {
+    "id": "msg-filler-ui-chime",
+    "ts": "2026-06-28T21:39:00.000Z",
+    "channel": "#demo-prep",
+    "author": "Theo Walsh",
+    "role": "Frontend Engineer",
+    "text": "The correction chime should fire when the overlay lands, not when the button is clicked.",
+    "tags": [
+      "ui",
+      "chime",
+      "overlay"
+    ]
+  }
+]

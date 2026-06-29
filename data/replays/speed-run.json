@@ -1,0 +1,161 @@
+{
+  "requestId": "fixture-benchmark-speed-001",
+  "replayed": true,
+  "hero": {
+    "providerRole": "hero",
+    "providerName": "cerebras",
+    "providerLabel": "Cerebras Gemma 4 31B",
+    "model": "gemma-4-31b",
+    "status": "success",
+    "verdict": {
+      "label": "SUPPORTED",
+      "confidence": 0.94,
+      "claim": "The latest Cerebras run was about 2.5x faster than the Google AI Studio lane.",
+      "oneLine": "The 2.5x speedup holds up against Arbor Labs run data.",
+      "because": [
+        "Arbor Labs BenchBot reports the Cerebras lane at 2.08s and the Google AI Studio lane at 5.21s, which is a 2.50x speedup.",
+        "The supporting source is an Arbor Labs Slack report, not the shared standup slide."
+      ],
+      "evidence": [
+        {
+          "id": "msg-speed-bot-2-5x",
+          "jobId": "job_speed_bot_reports",
+          "sourceType": "chat_log",
+          "title": "#benchmark-runs",
+          "author": "BenchBot",
+          "channel": "#benchmark-runs",
+          "timestamp": "2026-06-28T18:02:11.000Z",
+          "quote": "Arbor Labs run cp-2026-06-28-1842: Cerebras lane verdict chain 2.08s; Google AI Studio lane verdict chain 5.21s; speedup = 2.50x.",
+          "url": null,
+          "relevanceScore": 13,
+          "stance": "supports",
+          "reasoning": "The bot report supports Evan's 2.5x faster claim."
+        }
+      ],
+      "caveats": [
+        "This only verifies the speed claim, not provider cost."
+      ],
+      "recommendedFollowup": "Verify cost separately before using a pricing claim in narration."
+    },
+    "trace": {
+      "traceId": "trace_cerebras_speed_fixture",
+      "provider": "cerebras",
+      "model": "gemma-4-31b",
+      "totalMs": 2080,
+      "stages": [
+        {
+          "stage": "orchestrator",
+          "latencyMs": 512,
+          "tokensIn": 2210,
+          "tokensOut": 298,
+          "model": "gemma-4-31b",
+          "provider": "cerebras",
+          "success": true,
+          "error": null
+        },
+        {
+          "stage": "search_agent:job_speed_bot_reports",
+          "latencyMs": 421,
+          "tokensIn": 1280,
+          "tokensOut": 166,
+          "model": "gemma-4-31b",
+          "provider": "cerebras",
+          "success": true,
+          "error": null
+        },
+        {
+          "stage": "search_agent:job_cost_actuals",
+          "latencyMs": 466,
+          "tokensIn": 1322,
+          "tokensOut": 202,
+          "model": "gemma-4-31b",
+          "provider": "cerebras",
+          "success": true,
+          "error": null
+        }
+      ]
+    },
+    "startedAtIso": "2026-06-29T14:39:52.000Z",
+    "completedAtIso": "2026-06-29T14:39:54.080Z",
+    "error": null
+  },
+  "foil": {
+    "providerRole": "foil",
+    "providerName": "google",
+    "providerLabel": "Google AI Studio Gemma 4",
+    "model": "gemma-4-31b-it",
+    "status": "success",
+    "verdict": {
+      "label": "SUPPORTED",
+      "confidence": 0.92,
+      "claim": "The latest Cerebras run was about 2.5x faster than the Google AI Studio lane.",
+      "oneLine": "The 2.5x speedup holds up against Arbor Labs run data.",
+      "because": [
+        "Arbor Labs BenchBot shows a 2.50x speedup for the same transcript window."
+      ],
+      "evidence": [
+        {
+          "id": "msg-speed-bot-2-5x",
+          "jobId": "job_speed_bot_reports",
+          "sourceType": "chat_log",
+          "title": "#benchmark-runs",
+          "author": "BenchBot",
+          "channel": "#benchmark-runs",
+          "timestamp": "2026-06-28T18:02:11.000Z",
+          "quote": "Arbor Labs run cp-2026-06-28-1842: Cerebras lane verdict chain 2.08s; Google AI Studio lane verdict chain 5.21s; speedup = 2.50x.",
+          "url": null,
+          "relevanceScore": 13,
+          "stance": "supports",
+          "reasoning": "The bot report supports Evan's 2.5x faster claim."
+        }
+      ],
+      "caveats": [
+        "This only verifies the speed claim, not provider cost."
+      ],
+      "recommendedFollowup": "Verify cost separately before using a pricing claim in narration."
+    },
+    "trace": {
+      "traceId": "trace_foil_speed_fixture",
+      "provider": "google",
+      "model": "gemma-4-31b-it",
+      "totalMs": 5210,
+      "stages": [
+        {
+          "stage": "orchestrator",
+          "latencyMs": 1650,
+          "tokensIn": 2210,
+          "tokensOut": 286,
+          "model": "gemma-4-31b-it",
+          "provider": "google",
+          "success": true,
+          "error": null
+        },
+        {
+          "stage": "search_agent:job_speed_bot_reports",
+          "latencyMs": 1840,
+          "tokensIn": 1280,
+          "tokensOut": 160,
+          "model": "gemma-4-31b-it",
+          "provider": "google",
+          "success": true,
+          "error": null
+        },
+        {
+          "stage": "search_agent:job_cost_actuals",
+          "latencyMs": 2110,
+          "tokensIn": 1322,
+          "tokensOut": 198,
+          "model": "gemma-4-31b-it",
+          "provider": "google",
+          "success": true,
+          "error": null
+        }
+      ]
+    },
+    "startedAtIso": "2026-06-29T14:39:52.000Z",
+    "completedAtIso": "2026-06-29T14:39:57.210Z",
+    "error": null
+  },
+  "fasterMultiplier": 2.5,
+  "recap": "ClaimPulse verified the 2.5x speed claim from Arbor Labs BenchBot's run report."
+}
